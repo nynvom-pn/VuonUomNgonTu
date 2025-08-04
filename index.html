@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vườn Ươm Ngôn Từ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="game-container">
+
+        <div id="start-screen" class="screen active">
+            <h1>VƯỜN ƯƠM NGÔN TỪ</h1>
+            <p>Trò chơi trắc nghiệm Ngữ Văn Lớp 6</p>
+            <p>Giáo viên: Mạch Ngọc Tuyết</p>
+            <button id="start-btn">Bắt Đầu</button>
+        </div>
+
+        <div id="spinner-screen" class="screen">
+            <h2>Vòng Xoay May Mắn</h2>
+            <p>Ai sẽ đi trước?</p>
+            <div id="spinner-container">
+                <div id="spinner">
+                    <div class="hoami-side">Họa mi</div>
+                    <div class="sonca-side">Sơn Ca</div>
+                </div>
+                <div id="pointer"></div>
+            </div>
+            <button id="spin-btn">XOAY</button>
+        </div>
+        
+        <div id="game-screen" class="screen">
+            <div id="scoreboard">
+                <div class="team-score" id="hoami-score-board">
+                    <h3>Họa Mi</h3>
+                    <p id="hoami-score">0 điểm</p>
+                </div>
+                <div id="turn-indicator">
+                    <p>Lượt của</p>
+                    <h2 id="current-player-text">...</h2>
+                </div>
+                <div class="team-score" id="sonca-score-board">
+                    <h3>Sơn Ca</h3>
+                    <p id="sonca-score">0 điểm</p>
+                </div>
+            </div>
+            <p class="instruction">Hãy chọn một câu hỏi!</p>
+            <div id="question-grid">
+                </div>
+        </div>
+
+        <div id="end-screen" class="screen">
+            <h2>TRÒ CHƠI KẾT THÚC!</h2>
+            <p id="winner-text">Đội chiến thắng là...</p>
+            <div class="final-scores">
+                <p>Họa Mi: <span id="final-hoami-score">0</span> điểm</p>
+                <p>Sơn Ca: <span id="final-sonca-score">0</span> điểm</p>
+            </div>
+            <button id="play-again-btn">Chơi Lại</button>
+        </div>
+
+    </div>
+
+    <div id="question-modal" class="modal">
+        <div class="modal-content">
+            <h2 id="question-text">Đây là câu hỏi?</h2>
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
